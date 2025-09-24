@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Generator</title>
+    <link rel="stylesheet" href="dice-roll.css"> <!-- Link to external CSS file -->
+</head>
+<body>
+    <h1>
+        <img src="dicegenerator.gif" alt="Dice Generator" width = "400px"> <!-- Title Gif-->
+    </h1>
+
+    <!-- Dropdown to select dice type -->
+    <label for="diceSelect">Choose your dice: </label>
+    <select id="diceSelect">
+        <option value="6">D6</option>
+        <option value="10">D10</option>
+        <option value="20">D20</option>
+    </select>
+
+    <!-- Button to roll the dice -->
+    <button id="rollButton">Roll Dice</button>
+
+    <!-- Displays the result -->
+    <div id="result">Result: <span id="diceResult"></span>
+</div>
+
+    <!-- Decorative gifs -->
+<p><img src="dice-sticker.gif" alt="Dice Gif" width ="125px">
+<br><img src="d20-dice.gif" alt="D20 Gif" width ="150px"></p>
+    <script src="dice-roll.js"></script>
+</body>
+</html>
